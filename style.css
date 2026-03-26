@@ -1,0 +1,42 @@
+body {
+    background-color: beige;
+    font-family: sans-serif;
+    font-style: bold;
+    display: flex;
+    flex-direction: column; /* um embaixo do outro */
+    align-items: center;    /* centraliza horizontal */
+    justify-content: center; /* centraliza vertical */
+}
+
+h1 {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+#num1{
+    padding: 15px;
+    margin: 20px;
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 5px;
+}
+
+#num2{
+    padding: 15px;
+    margin: -30px;
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 5px;
+}
+
+#calcular{
+    padding: 12px;
+    margin: 35px;
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 5px;
+    text-align: center;
+}
+
+#resultado{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 20px;
+}
